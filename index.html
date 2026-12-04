@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Suman Soni – Build Your Side Hustle</title>
+<meta name="description" content="Students, homemakers & working professionals can learn practical digital skills and start a side hustle with guidance from Suman Soni.">
+<meta property="og:title" content="Suman Soni – Build Your Side Hustle">
+<meta property="og:image" content="https://i.ibb.co/Gf76FkkT/IMG-20261204-WA0009.jpg">
+<meta name="theme-color" content="#7C5CFC">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF8FF; --card:#fff;
+  --purple:#7C5CFC; --purple-soft:#EEE8FF; --purple-deep:#4B2FB8;
+  --pink:#FF6FB1; --pink-soft:#FFE7F2;
+  --orange:#FF9A4D; --orange-soft:#FFF0E0;
+  --red:#F0445B;
+  --ink:#251B3F; --muted:#6A6283; --line:rgba(124,92,252,.14);
+  --grad:linear-gradient(120deg,#7C5CFC 0%,#FF6FB1 55%,#FF9A4D 100%);
+  --grad-warm:linear-gradient(120deg,#FF6FB1,#FF9A4D 60%,#F0445B);
+  --shadow:0 18px 50px rgba(124,92,252,.16); --shadow-lg:0 30px 80px rgba(75,47,184,.28);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden;width:100%;max-width:100%;overscroll-behavior-x:none;touch-action:pan-y pinch-zoom}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;overflow-x:hidden;width:100%;max-width:100%;position:relative;overscroll-behavior-x:none;touch-action:pan-y pinch-zoom;padding-bottom:78px}
+h1,h2,h3,h4{font-family:'Fraunces',serif;line-height:1.18;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+section{padding:clamp(48px,7vw,88px) 0;position:relative;overflow:hidden}
+.wrap>*,.mentor-grid>*,.about-grid>*{min-width:0}
+video,iframe{max-width:100%}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+
+/* highlight helpers */
+.hl{background:linear-gradient(transparent 58%,rgba(255,154,77,.45) 58%);padding:0 3px;font-weight:700;color:inherit;border-radius:3px}
+.hl-pink{background:linear-gradient(transparent 58%,rgba(255,111,177,.4) 58%);padding:0 3px;font-weight:700;border-radius:3px}
+.hot{color:var(--red);font-weight:800}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+
+.sec-head{text-align:center;max-width:640px;margin:0 auto 38px}
+.tag{display:inline-block;font-weight:700;font-size:.8rem;color:var(--purple-deep);background:var(--purple-soft);padding:6px 16px;border-radius:100px;margin-bottom:14px}
+.sec-title{font-size:clamp(1.7rem,4.6vw,2.5rem);margin-bottom:10px}
+.sec-sub{color:var(--muted)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;font:700 1rem 'Plus Jakarta Sans',sans-serif;padding:16px 34px;border-radius:100px;transition:transform .3s,box-shadow .3s;position:relative;overflow:hidden}
+.btn-main{background:var(--grad);color:#fff;box-shadow:0 14px 34px rgba(255,111,177,.42)}
+.btn-main::after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 3.2s infinite}
+.btn-main:hover{transform:translateY(-3px);box-shadow:0 20px 44px rgba(255,111,177,.55)}
+.btn-block{width:100%}
+@keyframes shine{0%{left:-70%}60%,100%{left:130%}}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:500;background:rgba(251,248,255,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-family:'Fraunces',serif;font-weight:700;font-size:1.15rem;display:flex;align-items:center;gap:10px}
+.brand i{width:36px;height:36px;border-radius:12px;background:var(--grad);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:800}
+.nav .btn{padding:10px 24px;font-size:.88rem}
+
+/* hero */
+.hero{contain:paint;padding-top:clamp(20px,4vw,44px);padding-bottom:clamp(30px,5vw,60px);background:radial-gradient(600px 360px at 85% 0,rgba(255,111,177,.2),transparent 65%),radial-gradient(600px 400px at 0 20%,rgba(124,92,252,.18),transparent 65%),var(--bg);overflow:hidden}
+.hero-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.blob{position:absolute;border-radius:50%;filter:blur(50px);opacity:.5;z-index:0;animation:float 9s ease-in-out infinite}
+.b1{width:220px;height:220px;background:var(--orange);top:40px;right:-60px}
+.b2{width:200px;height:200px;background:var(--pink);bottom:0;left:-60px;animation-delay:-4s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-26px)}}
+.hero .wrap{position:relative;z-index:1;max-width:860px;text-align:center}
+.live{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:100px;padding:7px 16px;font-weight:700;font-size:.8rem;color:var(--red);margin-bottom:16px;box-shadow:0 8px 20px rgba(124,92,252,.1)}
+.live b{width:9px;height:9px;border-radius:50%;background:var(--red);animation:blink 1.4s infinite}
+@keyframes blink{0%,100%{box-shadow:0 0 0 0 rgba(240,68,91,.6)}70%{box-shadow:0 0 0 9px rgba(240,68,91,0)}}
+.video-frame{position:relative;border-radius:24px;padding:5px;background:var(--grad);box-shadow:var(--shadow-lg);animation:glow 4s ease-in-out infinite}
+@keyframes glow{0%,100%{box-shadow:0 26px 60px rgba(124,92,252,.3)}50%{box-shadow:0 26px 70px rgba(255,111,177,.42)}}
+.video-box{position:relative;width:100%;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#000}
+.video-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.hero-btn{margin-top:22px}
+.hero-btn small{display:block;margin-top:10px;color:var(--muted);font-size:.82rem;font-weight:500}
+
+/* photo */
+.mentor{background:#fff}
+.mentor-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,64px);align-items:center}
+.photo-wrap{position:relative;max-width:400px;justify-self:center;width:calc(100% - 28px);margin:14px auto}
+.photo-wrap::before{content:"";position:absolute;inset:-14px;border-radius:36px;background:var(--grad);transform:rotate(-4deg);opacity:.9}
+.photo{position:relative;border-radius:28px;overflow:hidden;border:5px solid #fff;box-shadow:var(--shadow-lg);background:#fff}
+.photo img{width:100%;height:auto;display:block}
+.float-card{position:absolute;right:-12px;bottom:26px;background:#fff;border-radius:16px;padding:12px 18px;box-shadow:var(--shadow);font-weight:800;font-size:.86rem;line-height:1.4;animation:bob 4s ease-in-out infinite}
+.float-card small{display:block;font-weight:500;color:var(--muted);font-size:.74rem}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.mentor h1{font-size:clamp(1.9rem,5.4vw,3rem);margin-bottom:16px}
+.mentor .lede{color:var(--muted);font-size:1.04rem;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.chip{background:var(--purple-soft);color:var(--purple-deep);font-weight:700;font-size:.86rem;padding:8px 16px;border-radius:100px}
+.chip:nth-child(2){background:var(--pink-soft);color:#C21F72}
+.chip:nth-child(3){background:var(--orange-soft);color:#B3560B}
+.chip:nth-child(4){background:#FFE4E8;color:#B3162D}
+
+/* about */
+.about{background:linear-gradient(180deg,var(--bg),#F5EEFF)}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(26px,5vw,56px);align-items:center}
+.mission{background:#fff;color:var(--ink);border:2px solid var(--pink);border-radius:28px;padding:38px 30px;box-shadow:var(--shadow-lg)}
+.mission .ico{font-size:2.2rem;margin-bottom:12px}
+.mission h3{margin-bottom:10px}
+.mission h3{color:var(--purple-deep)}
+.mission p{color:#0E8A4B;font-weight:600}
+.mission p b{color:#067A3E;font-weight:800}
+.about h2{font-size:clamp(1.7rem,4.5vw,2.3rem);margin-bottom:14px}
+.about p{color:var(--muted);margin-bottom:16px}
+.points{list-style:none;display:grid;gap:12px;margin:18px 0 26px}
+.points li{display:flex;align-items:center;gap:14px;font-weight:700;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 16px;transition:transform .3s}
+.points li:hover{transform:translateX(6px)}
+.points span{width:40px;height:40px;border-radius:12px;background:var(--purple-soft);display:grid;place-items:center;flex-shrink:0}
+
+/* testimonial videos */
+.stories{background:var(--bg)}
+.shorts-wrap{position:relative}
+.shorts{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 18px;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:var(--pink) transparent;justify-content:flex-start;overscroll-behavior-x:contain;touch-action:pan-x pan-y}
+.shorts::-webkit-scrollbar{height:6px}.shorts::-webkit-scrollbar-thumb{background:var(--pink);border-radius:4px}
+.short{flex:0 0 auto;width:min(260px,70vw);aspect-ratio:9/16;border-radius:22px;overflow:hidden;background:#000;border:3px solid #fff;box-shadow:var(--shadow);scroll-snap-align:center;transition:transform .3s}
+.short:hover{transform:translateY(-6px)}
+.short video{width:100%;height:100%;object-fit:cover;display:block}
+
+/* google reviews */
+.reviews{background:#fff}
+.g-summary{display:inline-flex;align-items:center;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:100px;padding:10px 22px;margin-top:6px;box-shadow:0 8px 20px rgba(124,92,252,.08)}
+.g-logo{font:800 1.4rem 'Plus Jakarta Sans',sans-serif;letter-spacing:-.02em}
+.g-logo span:nth-child(1){color:#4285F4}.g-logo span:nth-child(2){color:#EA4335}.g-logo span:nth-child(3){color:#FBBC05}.g-logo span:nth-child(4){color:#4285F4}.g-logo span:nth-child(5){color:#34A853}.g-logo span:nth-child(6){color:#EA4335}
+.g-score{font-weight:800}
+.stars{color:#FFB400;letter-spacing:2px}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.rev{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:24px;transition:transform .3s,box-shadow .3s}
+.rev:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.rev-top{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.avatar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:800}
+.rev:nth-child(1) .avatar{background:var(--purple)}.rev:nth-child(2) .avatar{background:var(--pink)}.rev:nth-child(3) .avatar{background:var(--orange)}
+.rev-top b{display:block;line-height:1.2}.rev-top small{color:var(--muted)}
+.rev p{color:var(--muted);font-size:.94rem;margin-top:8px}
+
+/* faq */
+.faq{background:linear-gradient(180deg,#fff,#F5EEFF)}
+.faq-list{max-width:780px;margin:0 auto;display:grid;gap:12px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:box-shadow .3s,border-color .3s}
+.faq-item.open{box-shadow:var(--shadow);border-color:rgba(255,111,177,.5)}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:20px 24px;font:700 1rem 'Plus Jakarta Sans',sans-serif;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.faq-item.open .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 24px 22px;color:var(--muted);font-size:.95rem}
+
+/* final */
+.final{background:radial-gradient(700px 400px at 50% 0,rgba(255,111,177,.3),transparent 65%),linear-gradient(160deg,#4B2FB8,#7C5CFC 55%,#B35BD6);color:#fff;text-align:center}
+.final .wrap{max-width:820px}
+.final h2{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:10px}
+.final .sub{opacity:.9;margin-bottom:32px}
+.card{background:#fff;color:var(--ink);border-radius:28px;padding:clamp(24px,4vw,38px);box-shadow:var(--shadow-lg);text-align:left;margin-bottom:24px}
+.card h3{font-size:1.35rem;margin-bottom:6px}
+.card>p{color:var(--muted);margin-bottom:16px}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}
+.info div{border-radius:14px;padding:13px 16px;font-size:.9rem;font-weight:700}
+.info div:nth-child(1){background:var(--purple-soft);color:var(--purple-deep)}
+.info div:nth-child(2){background:var(--pink-soft);color:#C21F72}
+.info div:nth-child(3){background:var(--orange-soft);color:#B3560B}
+.numline{font-weight:800;margin-bottom:18px}
+.promise{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:18px;padding:16px 22px;margin-bottom:24px;font-weight:700;font-size:.94rem}
+.contact{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:24px;text-align:left}
+.contact div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:14px 18px}
+.contact dt{font-size:.74rem;font-weight:700;letter-spacing:.06em;color:#FFD6A8}
+.contact dd{font-weight:700}
+.contact a{text-decoration:underline;text-underline-offset:3px}
+.privacy{display:inline-flex;gap:8px;padding:10px 22px;border-radius:100px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff;font:600 .85rem 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+.privacy:hover{background:rgba(255,255,255,.25)}
+.sign{margin-top:24px;opacity:.92;font-size:.94rem}
+.sign strong{display:block;font:700 1.3rem 'Fraunces',serif;color:#FFD6A8;margin-top:6px}
+.disclaimer{margin-top:26px;font-size:.76rem;opacity:.75;max-width:640px;margin-left:auto;margin-right:auto}
+
+.powered{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);font-size:.85rem;opacity:.9}
+.powered a{font-weight:800;color:#FFD6A8;text-decoration:underline;text-underline-offset:3px}
+/* floats */
+.wa-float{position:fixed;right:16px;bottom:90px;z-index:600;width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,#25D366,#128C7E);display:grid;place-items:center;box-shadow:0 12px 28px rgba(18,140,126,.5);animation:pulse 2.4s infinite}
+.wa-float svg{width:28px;height:28px}
+@keyframes pulse{0%,100%{box-shadow:0 12px 28px rgba(18,140,126,.45)}50%{box-shadow:0 12px 38px rgba(18,140,126,.9)}}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:550;background:rgba(255,255,255,.95);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;box-shadow:0 -10px 30px rgba(124,92,252,.12)}
+.bar p{flex:1;font-weight:800;font-size:.86rem;line-height:1.3}
+.bar p span{display:block;font-weight:500;font-size:.74rem;color:var(--muted)}
+.bar .btn{padding:12px 22px;font-size:.9rem}
+
+/* modals */
+.overlay{position:fixed;inset:0;background:rgba(37,27,63,.72);backdrop-filter:blur(5px);z-index:10000;display:grid;place-items:center;padding:16px;opacity:0;visibility:hidden;transition:.3s}
+.overlay.show{opacity:1;visibility:visible}
+.modal{background:#fff;border-radius:26px;width:100%;max-width:440px;max-height:90vh;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow-lg);transform:translateY(20px) scale(.96);transition:.35s}
+.overlay.show .modal{transform:none}
+.modal-top{background:var(--grad);color:#fff;padding:28px 26px 22px;position:relative}
+.modal-top h3{font-size:1.3rem;margin-bottom:4px}
+.modal-top p{font-size:.9rem;opacity:.95}
+.x{position:absolute;top:14px;right:14px;padding:6px 14px;border-radius:100px;border:0;background:rgba(255,255,255,.28);color:#fff;font:700 .8rem 'Plus Jakarta Sans',sans-serif;cursor:pointer}
+.modal-body{padding:24px 26px 28px;overflow-y:auto}
+.field{margin-bottom:16px}
+.field label{display:block;font-weight:700;font-size:.85rem;margin-bottom:7px}
+.field input{width:100%;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line);font:500 1rem 'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--ink)}
+.field input:focus{outline:none;border-color:var(--pink);box-shadow:0 0 0 4px rgba(255,111,177,.18)}
+.field .err{display:none;color:var(--red);font-size:.78rem;font-weight:700;margin-top:5px}
+.field.bad input{border-color:var(--red)}.field.bad .err{display:block}
+.pp{max-width:560px}
+.pp-body{padding:24px 26px;overflow-y:auto;font-size:.94rem;color:var(--muted)}
+.pp-body h4{font:700 1rem 'Plus Jakarta Sans',sans-serif;color:var(--ink);margin:14px 0 6px}
+.pp-body h4:first-child{margin-top:0}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .mentor-grid,.about-grid{grid-template-columns:1fr}
+  .rev-grid{grid-template-columns:1fr}
+  .info{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .blob{display:none}
+  body{font-size:15px}
+  .wrap{padding:0 14px}
+  section{padding:40px 0}
+  .hero{padding-top:14px;padding-bottom:30px}
+  .live{font-size:.72rem;padding:6px 12px;margin-bottom:12px}
+  .video-frame{border-radius:18px;padding:4px}
+  .video-box{border-radius:14px}
+  .hero-btn .btn,.mentor .btn,.about .btn{width:100%;padding:15px 20px}
+  .mentor-grid,.about-grid{gap:26px}
+  .mentor,.about,.stories,.reviews,.faq{text-align:left}
+  .mentor h1{font-size:1.75rem}
+  .about h2,.sec-title{font-size:1.5rem}
+  .sec-head{margin-bottom:24px}
+  .chip{font-size:.78rem;padding:7px 12px}
+  .photo-wrap{width:calc(100% - 36px);margin:16px auto}
+  .photo-wrap::before{inset:-10px}
+  .float-card{right:-6px;bottom:18px;padding:10px 14px;font-size:.78rem}
+  .mission{padding:28px 22px}
+  .short{width:min(240px,72vw)}
+  .g-summary{gap:8px;padding:8px 14px;flex-wrap:wrap;justify-content:center}
+  .rev{padding:20px}
+  .faq-q{padding:16px 18px;font-size:.94rem}
+  .faq-a p{padding:0 18px 18px}
+  .card{padding:22px 18px}
+  .contact{grid-template-columns:1fr}
+  .promise{flex-direction:column;gap:6px;text-align:center}
+  .nav .wrap{height:58px}
+  .brand{font-size:1rem}
+  .nav .btn{padding:9px 18px;font-size:.82rem}
+  .bar p{font-size:.8rem}
+  .bar .btn{padding:11px 18px;font-size:.85rem;white-space:nowrap}
+  .wa-float{width:50px;height:50px;right:12px;bottom:84px}
+  .modal-top{padding:22px 20px 18px}.modal-body{padding:20px}
+}
+@media(min-width:901px){body{padding-bottom:0}.bar{display:none}.wa-float{bottom:24px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ===== MOTION GRAPHICS LAYER ===== */
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes spin{to{--ang:360deg}}
+@keyframes gradmove{to{background-position:200% center}}
+@keyframes rise{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:.85}100%{transform:translateY(var(--rise,-600px)) scale(1.2);opacity:0}}
+@keyframes wordup{0%{opacity:0;transform:translateY(34px) scale(.9);filter:blur(6px)}100%{opacity:1;transform:none;filter:blur(0)}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes wob{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(3deg) scale(1.02)}}
+@keyframes ringpulse{0%{box-shadow:0 0 0 0 rgba(255,111,177,.55),0 14px 34px rgba(255,111,177,.42)}70%{box-shadow:0 0 0 18px rgba(255,111,177,0),0 14px 34px rgba(255,111,177,.42)}100%{box-shadow:0 0 0 0 rgba(255,111,177,0),0 14px 34px rgba(255,111,177,.42)}}
+@keyframes ripple{to{transform:scale(4);opacity:0}}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(18px,-22px)}}
+
+.progress{position:fixed;top:0;left:0;height:4px;width:100%;z-index:9999;transform-origin:0 50%;transform:scaleX(0);background:var(--grad);pointer-events:none}
+.nav{transition:box-shadow .3s,background .3s}
+.nav.scrolled{box-shadow:0 10px 30px rgba(124,92,252,.14)}
+
+.grad-text{background:linear-gradient(90deg,#7C5CFC,#FF6FB1,#FF9A4D,#FF6FB1,#7C5CFC);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:gradmove 5s linear infinite}
+
+.video-frame{background:conic-gradient(from var(--ang),#7C5CFC,#FF6FB1,#FF9A4D,#7C5CFC);animation:glow 4s ease-in-out infinite,spin 6s linear infinite}
+
+.hero-title{font:800 clamp(1.9rem,6vw,3.2rem)/1.15 'Fraunces',serif;margin-bottom:20px;letter-spacing:-.01em}
+.hero-title span{display:inline-block;opacity:0;animation:wordup .9s cubic-bezier(.2,.8,.2,1) forwards,gradmove 5s linear infinite;background:linear-gradient(90deg,#7C5CFC,#FF6FB1,#FF9A4D,#FF6FB1,#7C5CFC);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;margin:0 6px}
+.hero-title span:nth-child(1){animation-delay:.1s,0s}
+.hero-title span:nth-child(2){animation-delay:.45s,0s}
+.hero-title span:nth-child(3){animation-delay:.8s,0s}
+.live{animation:bob 4s ease-in-out infinite}
+
+.spark{position:absolute;bottom:-20px;border-radius:50%;opacity:0;animation:rise linear infinite;pointer-events:none}
+.sparks{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.final .wrap{position:relative;z-index:1}
+.b1,.b2{animation:float 9s ease-in-out infinite,drift 14s ease-in-out infinite}
+
+.marquee{background:var(--grad);color:#fff;padding:14px 0;overflow:hidden;white-space:nowrap;position:relative;z-index:2;box-shadow:0 10px 30px rgba(124,92,252,.2)}
+.marquee-track{display:inline-flex;width:max-content;animation:marq 30s linear infinite;will-change:transform}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee span{padding:0 22px;font-weight:700;font-size:.95rem;display:inline-flex;align-items:center;gap:44px}
+.marquee span::after{content:"✦";opacity:.85}
+
+.photo-wrap::before{animation:wob 7s ease-in-out infinite}
+.photo-wrap{transition:transform .25s ease-out;will-change:transform}
+.fb{position:absolute;z-index:3;width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:1.3rem;box-shadow:var(--shadow);animation:bob 4s ease-in-out infinite}
+.fb1{top:-10px;left:-14px}
+.fb2{top:34%;right:-20px;animation-delay:-1.3s}
+.fb3{bottom:22%;left:-18px;animation-delay:-2.4s}
+.photo img{transition:transform .8s ease}
+.photo-wrap:hover .photo img{transform:scale(1.05)}
+
+.mission .ico{display:inline-block;animation:bob 3.5s ease-in-out infinite}
+.mission{position:relative}
+.mission::after{content:"";position:absolute;inset:-2px;border-radius:28px;padding:2px;background:conic-gradient(from var(--ang),#7C5CFC,#FF6FB1,#FF9A4D,#7C5CFC);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spin 7s linear infinite;pointer-events:none}
+.tag{position:relative;overflow:hidden}
+.tag::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.8),transparent);transform:skewX(-20deg);animation:shine 3.6s infinite}
+.points li{transition:transform .3s,box-shadow .3s,border-color .3s}
+.points li:hover{box-shadow:var(--shadow);border-color:rgba(255,111,177,.5)}
+.points li span{transition:transform .4s}
+.points li:hover span{transform:rotate(-12deg) scale(1.15)}
+
+.short{transition:transform .4s,box-shadow .4s}
+.short:hover{box-shadow:0 26px 60px rgba(255,111,177,.35)}
+.rev{position:relative;overflow:hidden}
+.rev::after{content:"";position:absolute;top:0;left:0;height:4px;width:100%;background:var(--grad);transform:scaleX(0);transform-origin:left;transition:transform .5s}
+.rev:hover::after{transform:scaleX(1)}
+.stars{display:inline-block;animation:bob 3s ease-in-out infinite}
+.faq-q{transition:color .3s,padding-left .3s}
+.faq-q::after{content:"+";font:800 1.4rem/1 'Plus Jakarta Sans',sans-serif;color:var(--pink);transition:transform .35s;flex-shrink:0}
+.faq-item.open .faq-q::after{transform:rotate(135deg)}
+.faq-item:hover .faq-q{color:var(--purple-deep)}
+
+.final .card .btn-main,.bar .btn-main,.hero-btn .btn-main{animation:ringpulse 2.4s infinite}
+.card,.promise,.contact div{transition:transform .35s,box-shadow .35s}
+.contact div:hover,.promise:hover{transform:translateY(-4px)}
+.final{background-size:100% 100%}
+
+.btn .rp{position:absolute;border-radius:50%;background:rgba(255,255,255,.5);width:40px;height:40px;margin:-20px 0 0 -20px;transform:scale(0);animation:ripple .7s ease-out forwards;pointer-events:none}
+
+.reveal-left{transform:translateX(-46px)}
+.reveal-right{transform:translateX(46px)}
+.reveal-zoom{transform:scale(.9) translateY(20px)}
+.reveal.in{transform:none}
+@media(prefers-reduced-motion:reduce){.hero-title span{opacity:1}.progress{display:none}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<!-- LEAD MODAL -->
+<div class="overlay" id="leadOverlay">
+  <div class="modal">
+    <div class="modal-top">
+      <button class="x" id="leadClose" aria-label="Close">Close</button>
+      <h3>Let's Get You Started</h3>
+      <p>Fill in your details to continue on WhatsApp.</p>
+    </div>
+    <div class="modal-body">
+      <form id="leadForm" novalidate>
+        <div class="field" id="fName"><label for="leadName">Full Name</label><input type="text" id="leadName" placeholder="Enter your full name" autocomplete="name"><div class="err">Please enter your name</div></div>
+        <div class="field" id="fAge"><label for="leadAge">Age</label><input type="number" id="leadAge" inputmode="numeric" placeholder="Enter your age" min="10" max="99"><div class="err">Please enter a valid age</div></div>
+        <div class="field" id="fProf"><label for="leadProfession">Profession</label><input type="text" id="leadProfession" placeholder="Student / Homemaker / Working Professional"><div class="err">Please enter your profession</div></div>
+        <button type="submit" class="btn btn-main btn-block">Continue on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- PRIVACY MODAL -->
+<div class="overlay" id="ppOverlay">
+  <div class="modal pp">
+    <div class="modal-top"><h3>Privacy Policy</h3><button class="x" id="ppClose" aria-label="Close">Close</button></div>
+    <div class="pp-body">
+      <h4>Information We Collect</h4><p>We collect information you provide directly, such as your name, age, profession and phone number when you contact us or fill our forms.</p>
+      <h4>How We Use Your Information</h4><p>Your information is used only to communicate with you about our training programs, provide support, and share updates you have shown interest in.</p>
+      <h4>Data Protection</h4><p>We use appropriate security measures to protect your personal information. Your data is never sold to third parties.</p>
+      <h4>Your Rights</h4><p>You can ask to access, correct or delete your information at any time by contacting us.</p>
+      <h4>Consent</h4><p>By using our services, you agree to this privacy policy.</p>
+    </div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#" class="brand"><i>S</i> Suman Soni</a>
+    <a href="#" class="btn btn-main js-lead">Join Now</a>
+  </div>
+</header>
+
+<a href="https://wa.me/918076641607?text=I%20am%20interested" target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M20.5 3.5A11.9 11.9 0 0 0 12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6A12 12 0 0 0 12 24c6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.5zM12 21.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.800 9.800 0 0 1 2.200 12C2.200 6.600 6.600 2.200 12 2.200c2.600 0 5.100 1 6.900 2.900A9.700 9.700 0 0 1 21.800 12c0 5.400-4.400 9.800-9.800 9.800zm5.400-7.300c-.3-.1-1.800-.9-2-1s-.5-.1-.7.1l-.9 1.100c-.2.200-.3.200-.6.100a8 8 0 0 1-4-3.500c-.3-.5.300-.5.900-1.600.1-.2 0-.4 0-.5l-.9-2.100c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.500s1.100 2.900 1.200 3.100c.1.200 2.100 3.200 5.100 4.500 1.900.8 2.600.9 3.500.7.600-.1 1.800-.7 2-1.400.3-.7.3-1.300.2-1.400-.1-.1-.3-.2-.6-.3z"/></svg></a>
+
+<!-- 1. HERO: VIDEO + BUTTON -->
+<section class="hero">
+  <div class="hero-bg"><span class="blob b1"></span><span class="blob b2"></span></div>
+  <div class="wrap">
+    <span class="live"><b></b> Admissions open · Limited seats</span>
+    <p class="hero-title"><span>Learn.</span> <span>Build.</span> <span>Grow.</span></p>
+    <div class="video-frame">
+      <div class="video-box">
+        <iframe src="https://www.youtube.com/embed/ZznRwNgpaZc?rel=0&modestbranding=1&playsinline=1" title="Watch Suman Soni's introduction" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+    <div class="hero-btn">
+      <a href="#" class="btn btn-main js-lead">Join Now</a>
+      <small>Takes <span class="hl-pink">less than 1 minute</span> · Reply on WhatsApp</small>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Social Media Management</span><span>Content Creation</span><span>Affiliate Marketing</span><span>Digital Skills</span><span>Work From Home</span><span>Step-by-Step Guidance</span>
+    <span>Social Media Management</span><span>Content Creation</span><span>Affiliate Marketing</span><span>Digital Skills</span><span>Work From Home</span><span>Step-by-Step Guidance</span>
+  </div>
+</div>
+
+<!-- 2. PHOTO -->
+<section class="mentor">
+  <div class="wrap mentor-grid">
+    <div class="photo-wrap reveal">
+      <div class="photo"><img src="https://i.ibb.co/Gf76FkkT/IMG-20261204-WA0009.jpg" alt="Suman Soni" loading="lazy"></div>
+      <span class="fb fb1">✨</span><span class="fb fb2">💻</span><span class="fb fb3">🚀</span>
+      <div class="float-card">Your Mentor<small>Suman Soni</small></div>
+    </div>
+    <div class="reveal">
+      <h1>Build a real <span class="grad-text">side hustle</span> from home — <span class="hl">no experience needed</span></h1>
+      <p class="lede">Homemakers, students and working professionals learn <b>practical, skill-based ways</b> to earn online, with step-by-step mentorship from Suman Soni.</p>
+      <div class="chips">
+        <span class="chip">Beginner friendly</span>
+        <span class="chip">Work from anywhere</span>
+        <span class="chip">Just 1–2 hrs/day</span>
+        <span class="chip">Personal guidance</span>
+      </div>
+      <a href="#" class="btn btn-main js-lead">Connect With Me</a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. ABOUT -->
+<section class="about">
+  <div class="wrap about-grid">
+    <div class="mission reveal"><div class="ico">🎯</div><h3>Our Mission</h3><p>Help you build a genuine side hustle from home — <b>step by step, with no prior experience needed.</b></p></div>
+    <div class="reveal">
+      <span class="tag">About Your Mentor</span>
+      <h2>Hi, I'm <span class="grad-text">Suman Soni</span></h2>
+      <p>Are you a student, working professional or homemaker looking to start a reliable side hustle journey? I help people like you learn <span class="hl">in-demand digital skills</span> and build a sustainable income source — part-time or full-time, from the comfort of home.</p>
+      <ul class="points">
+        <li><span>✅</span> Real, skill-based opportunities</li>
+        <li><span>💻</span> Work from anywhere</li>
+        <li><span>🌱</span> Sustainable growth</li>
+      </ul>
+      <a href="#" class="btn btn-main js-lead">Start Your Journey</a>
+    </div>
+  </div>
+</section>
+
+<!-- 4. TESTIMONIAL VIDEOS -->
+<section class="stories">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag">Real Stories</span>
+      <h2 class="sec-title">Real <span class="grad-text">Student Stories</span></h2>
+      <p class="sec-sub">Swipe to watch student videos</p>
+    </div>
+    <div class="shorts-wrap reveal">
+      <div class="shorts" id="shorts"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. GOOGLE REVIEWS -->
+<!-- NOTE: Replace the sample names/text below with your real Google reviews. -->
+<section class="reviews">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag">Google Reviews</span>
+      <h2 class="sec-title">What People <span class="hl">Say About Us</span></h2>
+      <div class="g-summary">
+        <span class="g-logo" aria-label="Google"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></span>
+        <span class="stars" aria-hidden="true">★★★★★</span>
+        <span class="g-score">Reviews</span>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <article class="rev reveal">
+        <div class="rev-top"><div class="avatar">S</div><div><b>Student</b><small>Google review</small></div></div>
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <p>Very <b>clear guidance</b> and easy to follow. I could start learning from day one without any prior experience.</p>
+      </article>
+      <article class="rev reveal">
+        <div class="rev-top"><div class="avatar">H</div><div><b>Homemaker</b><small>Google review</small></div></div>
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <p>Madam is <b>supportive and always available</b> to solve doubts. It fits perfectly around my household time.</p>
+      </article>
+      <article class="rev reveal">
+        <div class="rev-top"><div class="avatar">W</div><div><b>Working Professional</b><small>Google review</small></div></div>
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <p>Practical, <b>step-by-step approach</b>. Just 1–2 hours a day alongside my job is enough to keep going.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 6. FAQ -->
+<section class="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="tag">Questions</span>
+      <h2 class="sec-title">Frequently Asked <span class="grad-text">Questions</span></h2>
+    </div>
+    <div class="faq-list reveal" id="faq">
+      <div class="faq-item open"><button class="faq-q">What kind of work will I be doing?</button><div class="faq-a"><p>Digital skills such as social media management, content creation, affiliate marketing and more — all <b>skill-based</b>.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Is this program legitimate &amp; safe?</button><div class="faq-a"><p>We focus on real, in-demand skills and guide you step by step. Results depend on your effort and consistency.</p></div></div>
+      <div class="faq-item"><button class="faq-q">How much time daily?</button><div class="faq-a"><p>Just <b>1–2 hours daily</b>. Flexible for students, working professionals and homemakers.</p></div></div>
+      <div class="faq-item"><button class="faq-q">When will I start earning?</button><div class="faq-a"><p>It varies from person to person and depends on consistency and effort. We cannot guarantee any specific income.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Any prior experience needed?</button><div class="faq-a"><p><b>No experience needed.</b> We start from zero and guide you step by step.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="final">
+  <div class="sparks" id="finalSparks"></div>
+  <div class="wrap">
+    <h2 class="reveal">Ready to <span class="hl" style="color:#fff;background:linear-gradient(transparent 58%,rgba(255,154,77,.6) 58%)">Transform Your Life?</span></h2>
+    <p class="sub reveal">Join the community on its journey to financial independence</p>
+
+    <div class="card reveal">
+      <h3>How to Start?</h3>
+      <p>Simply share your details with me:</p>
+      <div class="info">
+        <div>📝 Name: Full Name</div>
+        <div>🎂 Age: Your Age</div>
+        <div>💼 Profession: Current Status</div>
+      </div>
+      <p class="numline">📌 Save my number: <span class="hot">+91 80766 41607</span></p>
+      <a href="#" class="btn btn-main btn-block js-lead">Start Now</a>
+    </div>
+
+    <div class="promise reveal"><span>📋 Complete details within 24 hours</span><span>🗺 Clear roadmap</span></div>
+
+    <dl class="contact reveal">
+      <div><dt>Mentor</dt><dd>Suman Soni</dd></div>
+      <div><dt>Mobile / WhatsApp</dt><dd><a href="tel:+918076641607">+91 80766 41607</a></dd></div>
+    </dl>
+
+    <button class="privacy" id="privacyBtn">Privacy Policy</button>
+
+    <p class="sign">Empower with skills • Support every vision • Dreams to direction<strong>With Strength &amp; Sincerity, Suman Soni</strong></p>
+    <p class="disclaimer">Disclaimer: Results vary from person to person and depend on individual effort, skills and consistency. No specific income is promised or guaranteed.</p>
+    <p class="powered">Powered by <a href="https://alymize.com" target="_blank" rel="noopener">Alymize</a> · alymize.com</p>
+  </div>
+</section>
+
+<div class="bar">
+  <p>Start your side hustle<span>Personal guidance · 24h reply</span></p>
+  <a href="#" class="btn btn-main js-lead">Join Now</a>
+</div>
+
+<script>
+/* TESTIMONIAL VIDEOS */
+const vids=[
+ 'https://neetudigital.vercel.app/VID-20260831-WA0015.mp4',
+ 'https://neetudigital.vercel.app/VID-20260831-WA0017.mp4',
+ 'https://neetudigital.vercel.app/VID-20260901-WA0011.mp4',
+ 'https://neetudigital.vercel.app/VID-20260909-WA0004.mp4'
+];
+const track=document.getElementById('shorts');
+vids.forEach((s,i)=>{const d=document.createElement('div');d.className='short';d.innerHTML='<video src="'+s+'" controls playsinline preload="metadata" aria-label="Student video '+(i+1)+'"></video>';track.appendChild(d);});
+const step=()=>{const it=track.querySelector('.short');return it?it.offsetWidth+16:290};
+const next=()=>{const max=track.scrollWidth-track.clientWidth;track.scrollLeft>=max-5?track.scrollTo({left:0,behavior:'smooth'}):track.scrollBy({left:step(),behavior:'smooth'})};
+const prev=()=>{track.scrollLeft<=5?track.scrollTo({left:track.scrollWidth,behavior:'smooth'}):track.scrollBy({left:-step(),behavior:'smooth'})};
+let timer=null,playing=false;
+const start=()=>{stop();if(!playing&&!window.matchMedia('(hover: none)').matches)timer=setInterval(next,3000)};
+const stop=()=>{if(timer)clearInterval(timer);timer=null};
+const vs=track.querySelectorAll('video');
+const sync=()=>{playing=[...vs].some(o=>!o.paused&&!o.ended);playing?stop():start()};
+vs.forEach(v=>{v.addEventListener('play',()=>{vs.forEach(o=>{if(o!==v)o.pause()});sync()});v.addEventListener('pause',sync);v.addEventListener('ended',sync)});
+track.addEventListener('mouseenter',stop);track.addEventListener('mouseleave',start);
+track.addEventListener('touchstart',stop,{passive:true});
+track.addEventListener('touchend',()=>setTimeout(start,3000),{passive:true});
+if(!window.matchMedia('(hover: none)').matches)start();
+
+window.addEventListener('scroll',()=>{if(window.scrollX!==0)window.scrollTo(0,window.scrollY)},{passive:true});
+
+/* FAQ */
+document.querySelectorAll('.faq-item').forEach(it=>{
+  const q=it.querySelector('.faq-q'),a=it.querySelector('.faq-a');
+  if(it.classList.contains('open'))a.style.maxHeight=a.scrollHeight+'px';
+  q.addEventListener('click',()=>{
+    const open=it.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>{i.classList.remove('open');i.querySelector('.faq-a').style.maxHeight=null});
+    if(!open){it.classList.add('open');a.style.maxHeight=a.scrollHeight+'px'}
+  });
+});
+
+/* SCROLL REVEAL */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3)*90+'ms';io.observe(el)});
+
+/* PRIVACY */
+const pp=document.getElementById('ppOverlay');
+const ppHide=()=>{pp.classList.remove('show');document.body.style.overflow=''};
+document.getElementById('privacyBtn').onclick=()=>{pp.classList.add('show');document.body.style.overflow='hidden'};
+document.getElementById('ppClose').onclick=ppHide;
+pp.addEventListener('click',e=>{if(e.target===pp)ppHide()});
+
+/* LEAD FORM -> WhatsApp */
+const WA='https://wa.me/918076641607';
+const lo=document.getElementById('leadOverlay'),form=document.getElementById('leadForm');
+const nm=document.getElementById('leadName'),ag=document.getElementById('leadAge'),pr=document.getElementById('leadProfession');
+const openLead=()=>{lo.classList.add('show');document.body.style.overflow='hidden'};
+const closeLead=()=>{lo.classList.remove('show');document.body.style.overflow=''};
+document.getElementById('leadClose').onclick=closeLead;
+lo.addEventListener('click',e=>{if(e.target===lo)closeLead()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeLead();ppHide()}});
+document.querySelectorAll('.js-lead').forEach(el=>el.addEventListener('click',e=>{e.preventDefault();openLead()}));
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const checks=[['fName',nm.value.trim().length>1],['fAge',ag.value&&+ag.value>9&&+ag.value<100],['fProf',pr.value.trim().length>1]];
+  let ok=true;checks.forEach(([id,v])=>{document.getElementById(id).classList.toggle('bad',!v);if(!v)ok=false});
+  if(!ok)return;
+  const msg='Hi, I am interested.\nName: '+nm.value.trim()+'\nAge: '+ag.value.trim()+'\nProfession: '+pr.value.trim();
+  closeLead();
+  window.open(WA+'?text='+encodeURIComponent(msg),'_blank');
+  form.reset();
+});
+window.addEventListener('load',()=>setTimeout(()=>{if(!lo.classList.contains('show'))openLead()},6000));
+
+/* ===== MOTION GRAPHICS ===== */
+const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* reveal variants */
+document.querySelector('.photo-wrap')?.classList.add('reveal-left');
+document.querySelector('.mentor-grid>.reveal:last-child')?.classList.add('reveal-right');
+document.querySelector('.mission')?.classList.add('reveal-left');
+document.querySelector('.about-grid>.reveal:last-child')?.classList.add('reveal-right');
+document.querySelectorAll('.rev').forEach(el=>el.classList.add('reveal-zoom'));
+document.querySelectorAll('.points li').forEach((li,i)=>{li.classList.add('reveal','reveal-left');li.style.transitionDelay=(i*140+250)+'ms';io.observe(li)});
+document.querySelectorAll('.faq-item').forEach((it,i)=>{it.classList.add('reveal','reveal-zoom');it.style.transitionDelay=(i*90)+'ms';io.observe(it)});
+
+/* scroll progress + nav shadow */
+const prog=document.getElementById('progress'),navEl=document.querySelector('.nav');
+let tick=false;
+const onScroll=()=>{
+  if(tick)return;tick=true;
+  requestAnimationFrame(()=>{
+    const h=document.documentElement.scrollHeight-innerHeight;
+    prog.style.transform='scaleX('+(h>0?Math.min(scrollY/h,1):0)+')';
+    navEl.classList.toggle('scrolled',scrollY>10);
+    tick=false;
+  });
+};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* floating sparkles */
+function sparks(box,n){
+  if(reduce||!box)return;
+  const h=box.offsetHeight||600,cols=['#FF6FB1','#FF9A4D','#7C5CFC','#ffffff'];
+  for(let i=0;i<n;i++){
+    const s=document.createElement('span'),z=4+Math.random()*9;
+    s.className='spark';
+    s.style.cssText='left:'+(Math.random()*100)+'%;width:'+z+'px;height:'+z+'px;background:'+cols[i%cols.length]+';animation-duration:'+(7+Math.random()*9)+'s;animation-delay:'+(-Math.random()*14)+'s;--rise:'+(-(h+40))+'px';
+    box.appendChild(s);
+  }
+}
+sparks(document.querySelector('.hero-bg'),16);
+sparks(document.getElementById('finalSparks'),22);
+
+/* 3D tilt on mentor photo (desktop) */
+const pw=document.querySelector('.photo-wrap');
+if(pw&&!reduce&&matchMedia('(hover:hover)').matches){
+  pw.addEventListener('mousemove',e=>{
+    const r=pw.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+    pw.style.transform='perspective(900px) rotateY('+(x*10)+'deg) rotateX('+(-y*10)+'deg)';
+  });
+  pw.addEventListener('mouseleave',()=>{pw.style.transform=''});
+}
+
+/* button ripple */
+document.querySelectorAll('.btn').forEach(b=>b.addEventListener('click',e=>{
+  const r=b.getBoundingClientRect(),s=document.createElement('span');
+  s.className='rp';s.style.left=(e.clientX-r.left)+'px';s.style.top=(e.clientY-r.top)+'px';
+  b.appendChild(s);setTimeout(()=>s.remove(),700);
+}));
+</script>
+</body>
+</html>
